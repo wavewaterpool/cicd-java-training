@@ -39,9 +39,9 @@ jobs:
     - name: Build with Gradle Wrapper
       run: ./gradlew build
 
-    - name: Build Docker Image
+    - name: DockerHub Build And Push
       id: buildAndPushImage
-      uses: abhishek-070/docker-image-build-push-action@v1.0
+      uses: Abhishek-070/Dockerhub-Build-Push@v1.0
       with:
         registry_url: 'docker.io'
         repository_name: 'demo-app'
